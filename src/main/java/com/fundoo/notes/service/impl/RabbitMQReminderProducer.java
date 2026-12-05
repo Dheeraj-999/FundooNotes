@@ -11,7 +11,7 @@ import org.springframework.stereotype.Service;
 /*
  * Class Name  : RabbitMQReminderProducer
  * Description : Publishes reminder events to RabbitMQ.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 
