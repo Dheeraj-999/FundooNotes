@@ -5,7 +5,7 @@ package com.fundoo.notes.dto.response;
  * Class Name  : UserResponseDto
  * Description : Represents the safe user information returned
  *               by the application after registration.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
