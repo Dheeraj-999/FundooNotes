@@ -1,7 +1,6 @@
 package com.fundoo.notes.service.impl;
 
 import com.fundoo.notes.entity.Reminder;
-import com.fundoo.notes.exception.EmailDeliveryException;
 import com.fundoo.notes.repository.ReminderRepository;
 import com.fundoo.notes.service.MailService;
 
@@ -50,8 +49,10 @@ public class ReminderDispatchService {
                 reminder.setNotifiedAt(LocalDateTime.now());
                 reminderRepository.save(reminder);
                 logger.info("Reminder {} emailed to {}", reminder.getId(), reminder.getUser().getEmail());
-            } catch (EmailDeliveryException exception) {
+            } catch (RuntimeException exception) {
                 // Leave notifiedAt empty so the next tick retries the delivery.
+                // Catch every runtime failure so one bad reminder cannot stop the
+                // rest of the due reminders from being emailed.
                 logger.error("Failed to email reminder {}", reminder.getId(), exception);
             }
         }

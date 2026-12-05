@@ -29,6 +29,22 @@ mvn spring-boot:run
 If `APP_MAIL_USERNAME` / `APP_MAIL_PASSWORD` are empty, the app still starts, but
 `POST /api/users/forgot-password` returns **503** because no email can be delivered.
 
+### Persisting the settings (recommended)
+
+Environment variables only live in the shell that starts the backend, so a restart
+from the IDE or a new terminal silently loses them. To keep the credentials between
+restarts, copy the template and fill it in:
+
+```powershell
+Copy-Item application-local.properties.example application-local.properties
+notepad application-local.properties
+```
+
+`application.properties` imports that file automatically
+(`spring.config.import=optional:file:./application-local.properties`) and
+`.gitignore` keeps it out of version control. The file must sit in the backend
+project root (the directory you run `mvnw` from).
+
 ## 2. Restart Redis
 
 The verification code is stored in Redis with a TTL of `app.redis.otp-expiration`

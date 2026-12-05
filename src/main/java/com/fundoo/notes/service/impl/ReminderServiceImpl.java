@@ -27,6 +27,7 @@ import com.fundoo.notes.service.TokenService;
 
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.amqp.AmqpException;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -136,8 +137,19 @@ public class ReminderServiceImpl implements ReminderService {
                 reminder.getNote().getTitle(),
                 reminder.getReminderTime()
         );
-        reminderEventPublisher.publish(reminderEvent);
-        logger.info("Published reminder dispatch event to RabbitMQ for Note ID: {}", reminder.getNote().getId());
+        try {
+            reminderEventPublisher.publish(reminderEvent);
+            logger.info("Published reminder dispatch event to RabbitMQ for Note ID: {}", reminder.getNote().getId());
+        } catch (AmqpException exception) {
+            // RabbitMQ is only used for event broadcasting; the DB scheduler in
+            // ReminderDispatchService is what actually sends the reminder email.
+            // A broker outage must not fail reminder creation/update.
+            logger.warn(
+                    "Could not publish reminder event to RabbitMQ for Note ID: {}. "
+                            + "The reminder was saved and will still be emailed by the scheduler.",
+                    reminder.getNote().getId(),
+                    exception);
+        }
     }
 
     private User extractAuthenticatedUser(String authorizationToken) {

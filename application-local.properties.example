@@ -1,0 +1,16 @@
+# Local secrets for the Fundoo Notes backend.
+#
+# Copy this file to application-local.properties in the same directory (the
+# backend project root) and fill in your real values. The real file is ignored
+# by Git, so credentials are never committed. application.properties imports it
+# automatically at startup.
+#
+# For Gmail: enable 2-Step Verification, then create an App Password at
+# https://myaccount.google.com/apppasswords and paste the 16-character value
+# below (your normal Gmail password will NOT work).
+
+app.mail.host=smtp.gmail.com
+app.mail.port=587
+app.mail.username=your-address@gmail.com
+app.mail.password=your-16-character-app-password
+app.mail.from=your-address@gmail.com
