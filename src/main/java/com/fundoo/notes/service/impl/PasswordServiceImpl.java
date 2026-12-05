@@ -9,7 +9,7 @@ import org.springframework.stereotype.Service;
  * Class Name  : PasswordServiceImpl
  * Description : Implements password hashing and verification
  *               using Spring Security's BCrypt encoder.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 @Service

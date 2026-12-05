@@ -24,7 +24,7 @@ import static org.mockito.Mockito.*;
  * Class Name  : UserServiceImplTest
  * Description : Tests registration and login business logic,
  *               including password encoding and token generation.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 @ExtendWith(MockitoExtension.class)
@@ -46,8 +46,8 @@ class UserServiceImplTest {
     void shouldRegisterUserWithEncodedPassword() {
 
         UserRegisterRequestDto request = new UserRegisterRequestDto();
-        request.setFirstName("Utakarsh");
-        request.setEmail("utakarsh@example.com");
+        request.setFirstName("Dheeraj");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("Password123");
 
         when(userRepository.findByEmail(request.getEmail()))
@@ -58,8 +58,8 @@ class UserServiceImplTest {
 
         User savedUser = new User();
         savedUser.setId(1L);
-        savedUser.setFirstName("Utakarsh");
-        savedUser.setEmail("utakarsh@example.com");
+        savedUser.setFirstName("Dheeraj");
+        savedUser.setEmail("dheeraj@example.com");
         savedUser.setPassword("$2a$10$encodedPasswordHash");
 
         when(userRepository.save(any(User.class)))
@@ -68,8 +68,8 @@ class UserServiceImplTest {
         UserResponseDto response = userService.register(request);
 
         assertEquals(1L, response.getId());
-        assertEquals("Utakarsh", response.getFirstName());
-        assertEquals("utakarsh@example.com", response.getEmail());
+        assertEquals("Dheeraj", response.getFirstName());
+        assertEquals("dheeraj@example.com", response.getEmail());
 
         verify(passwordService).encodePassword("Password123");
         verify(userRepository).save(any(User.class));
@@ -79,8 +79,8 @@ class UserServiceImplTest {
     void shouldRejectDuplicateEmail() {
 
         UserRegisterRequestDto request = new UserRegisterRequestDto();
-        request.setFirstName("Utakarsh");
-        request.setEmail("utakarsh@example.com");
+        request.setFirstName("Dheeraj");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("Password123");
 
         when(userRepository.findByEmail(request.getEmail()))
@@ -99,13 +99,13 @@ class UserServiceImplTest {
     void shouldLoginSuccessfullyWithCorrectPassword() {
 
         LoginRequestDto request = new LoginRequestDto();
-        request.setEmail("utakarsh@example.com");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("Password123");
 
         User user = new User();
         user.setId(1L);
-        user.setFirstName("Utakarsh");
-        user.setEmail("utakarsh@example.com");
+        user.setFirstName("Dheeraj");
+        user.setEmail("dheeraj@example.com");
         user.setPassword("$2a$10$encodedPasswordHash");
 
         when(userRepository.findByEmail(request.getEmail()))
@@ -115,7 +115,7 @@ class UserServiceImplTest {
                 "Password123", "$2a$10$encodedPasswordHash"))
                 .thenReturn(true);
 
-        when(tokenService.generateToken("utakarsh@example.com"))
+        when(tokenService.generateToken("dheeraj@example.com"))
                 .thenReturn("sample.jwt.token");
 
         LoginResponseDto response = userService.login(request);
@@ -127,7 +127,7 @@ class UserServiceImplTest {
                 "Password123", "$2a$10$encodedPasswordHash"
         );
 
-        verify(tokenService).generateToken("utakarsh@example.com");
+        verify(tokenService).generateToken("dheeraj@example.com");
     }
 
     @Test
@@ -155,11 +155,11 @@ class UserServiceImplTest {
     void shouldRejectLoginForIncorrectPassword() {
 
         LoginRequestDto request = new LoginRequestDto();
-        request.setEmail("utakarsh@example.com");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("WrongPassword");
 
         User user = new User();
-        user.setEmail("utakarsh@example.com");
+        user.setEmail("dheeraj@example.com");
         user.setPassword("$2a$10$encodedPasswordHash");
 
         when(userRepository.findByEmail(request.getEmail()))
