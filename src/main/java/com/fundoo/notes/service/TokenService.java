@@ -5,7 +5,7 @@ package com.fundoo.notes.service;
  * Class Name  : TokenService
  * Description : Defines operations for generating, validating
  *               and extracting information from JWT tokens.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 public interface TokenService {

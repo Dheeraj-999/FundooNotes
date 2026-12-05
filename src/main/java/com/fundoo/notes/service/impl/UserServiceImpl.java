@@ -18,7 +18,7 @@ import com.fundoo.notes.exception.InvalidCredentialsException;
  * Class Name  : UserServiceImpl
  * Description : Implements user registration and login,
  *               including password verification and JWT creation.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 @Service
