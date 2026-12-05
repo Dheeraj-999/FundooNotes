@@ -9,7 +9,7 @@ import java.time.LocalDateTime;
 /*
  * Class Name  : ReminderUpdateRequestDto
  * Description : Validates reminder time updates.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

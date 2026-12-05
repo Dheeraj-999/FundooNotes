@@ -10,7 +10,7 @@ import java.util.Optional;
 /*
  * Interface Name : LabelRepository
  * Description    : Provides database operations for user labels.
- * Author         : Utakarsh Jain
+ * Author         : Dheeraj Buchha
  * Date           : 25/11/2026
  */
 

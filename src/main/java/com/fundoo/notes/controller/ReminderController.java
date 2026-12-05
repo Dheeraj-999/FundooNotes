@@ -17,7 +17,7 @@ import java.util.List;
 /*
  * Class Name  : ReminderController
  * Description : Exposes REST APIs for managing user reminders.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

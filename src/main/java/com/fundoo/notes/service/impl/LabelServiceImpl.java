@@ -27,7 +27,7 @@ import java.util.List;
 /*
  * Class Name  : LabelServiceImpl
  * Description : Implements user-specific label management using JWT.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 

@@ -22,7 +22,7 @@ import java.util.Map;
  * Class Name  : GlobalExceptionHandler
  * Description : Centrally handles application exceptions and
  *               returns standardized HTTP error responses.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

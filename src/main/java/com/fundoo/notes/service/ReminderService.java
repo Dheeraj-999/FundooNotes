@@ -10,7 +10,7 @@ import java.util.List;
 /*
  * Class Name  : ReminderService
  * Description : Defines business operations for user reminders.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

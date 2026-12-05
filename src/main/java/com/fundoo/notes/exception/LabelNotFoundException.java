@@ -4,7 +4,7 @@ package com.fundoo.notes.exception;
 /*
  * Class Name  : LabelNotFoundException
  * Description : Handles missing labels and unauthorized label access.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date         : 25/11/2026
  */
 

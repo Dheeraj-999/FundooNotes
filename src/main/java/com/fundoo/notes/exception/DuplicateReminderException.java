@@ -4,7 +4,7 @@ package com.fundoo.notes.exception;
 /*
  * Class Name  : DuplicateReminderException
  * Description : Handles reminders that already exist for a note.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

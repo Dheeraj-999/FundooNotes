@@ -24,7 +24,7 @@ import static org.mockito.Mockito.*;
  * Class Name  : NoteControllerTest
  * Description : Tests REST controller responses for note
  *               creation and retrieval operations.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

@@ -6,7 +6,7 @@ import com.fundoo.notes.event.UserRegistrationEvent;
 /*
  * Class Name  : UserRegistrationEventPublisher
  * Description : Defines the user registration event publishing contract.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

@@ -4,7 +4,7 @@ package com.fundoo.notes.exception;
 /*
  * Class Name  : DuplicateLabelException
  * Description : Handles duplicate label creation attempts.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 

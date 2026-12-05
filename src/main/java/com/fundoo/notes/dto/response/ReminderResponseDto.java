@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 /*
  * Class Name  : ReminderResponseDto
  * Description : Returns reminder details to the client.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

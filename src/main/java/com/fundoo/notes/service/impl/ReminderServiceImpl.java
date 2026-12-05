@@ -29,7 +29,7 @@ import java.util.List;
 /*
  * Class Name  : ReminderServiceImpl
  * Description : Implements reminder scheduling and management using JWT.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 26/11/2026
  */
 

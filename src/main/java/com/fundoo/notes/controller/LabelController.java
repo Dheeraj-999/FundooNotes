@@ -16,7 +16,7 @@ import java.util.List;
 /*
  * Class Name  : LabelController
  * Description : Exposes REST APIs for managing user labels.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 

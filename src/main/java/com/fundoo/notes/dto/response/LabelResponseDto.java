@@ -4,7 +4,7 @@ package com.fundoo.notes.dto.response;
 /*
  * Class Name  : LabelResponseDto
  * Description : Returns label details to the client.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 
