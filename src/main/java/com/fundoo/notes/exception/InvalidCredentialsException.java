@@ -2,7 +2,7 @@
  * Class Name  : InvalidCredentialsException
  * Description : Custom exception thrown when login credentials
  *               are incorrect.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

@@ -2,7 +2,7 @@
  * Class Name  : GlobalExceptionHandler
  * Description : Centrally handles application exceptions and
  *               returns standardized HTTP error responses.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
