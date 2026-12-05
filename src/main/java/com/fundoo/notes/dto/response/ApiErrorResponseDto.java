@@ -3,7 +3,7 @@
  * Description : Represents a standardized API error response
  *               containing timestamp, status, error, message,
  *               request path and validation errors.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
