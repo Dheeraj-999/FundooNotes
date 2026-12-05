@@ -796,13 +796,9 @@ mvn clean test
 
 ## 16. Author Information & Acknowledgements
 
-### Project Author & Architect
-**Ashish Srivastava**  
-*Technical Architecture, System Design & Engineering*  
-
-### Engineering & Migration Maintenance
+### Project Author, Architect & Maintainer
 **Dheeraj Buchha**  
-*Repository Owner, Migration Engineer, and Code Modernization*  
+*Technical Architecture, System Design, Engineering & Maintenance*  
 - **GitHub:** [@Dheeraj-999](https://github.com/Dheeraj-999)  
 - **Repository:** [https://github.com/Dheeraj-999/FundooNotes](https://github.com/Dheeraj-999/FundooNotes)  
 
