@@ -12,7 +12,7 @@ import org.springframework.stereotype.Component;
 /*
  * Class Name  : UserRegistrationEventConsumer
  * Description : Consumes user registration events from ActiveMQ.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

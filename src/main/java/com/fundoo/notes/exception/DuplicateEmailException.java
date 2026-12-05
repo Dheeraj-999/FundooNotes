@@ -2,7 +2,7 @@
  * Class Name  : DuplicateEmailException
  * Description : Custom exception thrown when a user registers
  *               with an email address that already exists.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

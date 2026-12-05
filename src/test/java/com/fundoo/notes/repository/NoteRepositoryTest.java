@@ -3,7 +3,7 @@
  * Class Name  : NoteRepositoryTest
  * Description : Tests NoteRepository database operations,
  *               user-specific retrieval and note searching.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
@@ -40,9 +40,9 @@ class NoteRepositoryTest {
 
         User user = new User();
 
-        user.setFirstName("Utakarsh");
+        user.setFirstName("Dheeraj");
         user.setEmail(
-                "utakarsh-" + UUID.randomUUID() + "@example.com"
+                "dheeraj-" + UUID.randomUUID() + "@example.com"
         );
         user.setPassword("testPassword");
 
