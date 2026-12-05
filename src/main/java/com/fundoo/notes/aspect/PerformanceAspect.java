@@ -4,7 +4,7 @@ package com.fundoo.notes.aspect;
 /*
  * Class Name  : PerformanceAspect
  * Description : Measures execution time of service methods.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

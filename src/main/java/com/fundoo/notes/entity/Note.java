@@ -3,7 +3,7 @@
  * Class Name  : Note
  * Description : Represents a note created by a user and maps
  *               note details and lifecycle states to the database.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

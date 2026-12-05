@@ -6,7 +6,7 @@ import java.time.LocalDateTime;
 /*
  * Class Name  : ReminderEvent
  * Description : Stores reminder event details for RabbitMQ messaging.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

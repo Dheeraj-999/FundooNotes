@@ -12,7 +12,7 @@ import static org.junit.jupiter.api.Assertions.*;
  * Class Name  : JwtTokenServiceTest
  * Description : Tests JWT generation, subject extraction,
  *               signature validation and token expiration.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 class JwtTokenServiceTest {

@@ -4,7 +4,7 @@ package com.fundoo.notes.service;
 /*
  * Class Name  : OtpService
  * Description : Defines OTP generation and verification operations.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

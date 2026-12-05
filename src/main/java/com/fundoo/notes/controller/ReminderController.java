@@ -21,7 +21,7 @@ import java.util.Map;
 /*
  * Class Name  : ReminderController
  * Description : Accepts reminder requests and publishes events.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 
