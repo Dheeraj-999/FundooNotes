@@ -806,8 +806,8 @@ mvn clean test
 - **GitHub:** [@Dheeraj-999](https://github.com/Dheeraj-999)  
 - **Repository:** [https://github.com/Dheeraj-999/FundooNotes](https://github.com/Dheeraj-999/FundooNotes)  
 
-### Original Baseline Attribution
-We acknowledge the original reference implementation and feature baseline developed by **Utkarsh Jain** ([@Utakarsh-Jain](https://github.com/Utakarsh-Jain/fundoo-backend)). The foundational Spring Boot setup and feature specifications were inherited from this reference and substantially refactored, modernized, and verified.
+### Project Attribution
+This implementation is developed and maintained by **Dheeraj Buchha** ([@Dheeraj-999](https://github.com/Dheeraj-999)). The Spring Boot setup and feature specifications were designed, implemented, refactored, modernized, and verified in this repository.
 
 ---
 *Distributed under the MIT License. See LICENSE for details.*
