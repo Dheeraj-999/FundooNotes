@@ -21,7 +21,7 @@ import static org.mockito.Mockito.*;
  * Class Name  : UserControllerTest
  * Description : Tests REST controller responses for registration
  *               and login operations.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 @ExtendWith(MockitoExtension.class)
@@ -40,7 +40,7 @@ class UserControllerTest {
 
         UserResponseDto response =
                 new UserResponseDto(
-                        1L, "Utakarsh", "utakarsh@example.com"
+                        1L, "Dheeraj", "dheeraj@example.com"
                 );
 
         when(userService.register(request)).thenReturn(response);

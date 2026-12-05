@@ -23,7 +23,7 @@ import java.util.List;
  * Class Name  : NoteServiceImpl
  * Description : Implements note creation, retrieval and
  *               state update operations using JWT.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 @Service
