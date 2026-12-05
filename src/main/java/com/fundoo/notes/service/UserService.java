@@ -8,7 +8,7 @@ import com.fundoo.notes.dto.response.UserResponseDto;
  * Class Name  : UserService
  * Description : Defines the business operations supported
  *               by the user management module.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.*;
  * Class Name  : UserController
  * Description : Exposes REST endpoints for user management
  *               and delegates business operations to UserService.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

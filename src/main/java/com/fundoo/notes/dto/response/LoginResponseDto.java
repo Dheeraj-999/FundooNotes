@@ -5,7 +5,7 @@ package com.fundoo.notes.dto.response;
  * Class Name  : LoginResponseDto
  * Description : Represents the response returned after
  *               successful user authentication.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

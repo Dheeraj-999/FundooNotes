@@ -22,7 +22,7 @@ import static org.mockito.Mockito.*;
  * Class Name  : UserControllerTest
  * Description : Unit tests for the user registration REST controller,
  *               including response status and service delegation.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
@@ -40,14 +40,14 @@ class UserControllerTest {
     void shouldReturnCreatedWhenRegistrationSucceeds() {
 
         UserRegisterRequestDto request = new UserRegisterRequestDto();
-        request.setFirstName("Utakarsh");
-        request.setEmail("utakarsh@example.com");
+        request.setFirstName("Dheeraj");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("Password123");
 
         UserResponseDto response = new UserResponseDto(
                 1L,
-                "Utakarsh",
-                "utakarsh@example.com"
+                "Dheeraj",
+                "dheeraj@example.com"
         );
 
         when(userService.register(request)).thenReturn(response);

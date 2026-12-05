@@ -22,7 +22,7 @@ import static org.mockito.Mockito.*;
  * Class Name  : UserServiceImplTest
  * Description : Unit tests for user registration business logic,
  *               including successful registration and duplicate email.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
@@ -40,16 +40,16 @@ class UserServiceImplTest {
     void shouldRegisterUserSuccessfully() {
 
         UserRegisterRequestDto request = new UserRegisterRequestDto();
-        request.setFirstName("Utakarsh");
-        request.setEmail("utakarsh@example.com");
+        request.setFirstName("Dheeraj");
+        request.setEmail("dheeraj@example.com");
         request.setPassword("Password123");
 
-        when(userRepository.findByEmail("utakarsh@example.com"))
+        when(userRepository.findByEmail("dheeraj@example.com"))
                 .thenReturn(Optional.empty());
 
         User savedUser = new User(
-                "Utakarsh",
-                "utakarsh@example.com",
+                "Dheeraj",
+                "dheeraj@example.com",
                 "Password123"
         );
         savedUser.setId(1L);
@@ -60,8 +60,8 @@ class UserServiceImplTest {
 
         assertNotNull(response);
         assertEquals(1L, response.getId());
-        assertEquals("Utakarsh", response.getFirstName());
-        assertEquals("utakarsh@example.com", response.getEmail());
+        assertEquals("Dheeraj", response.getFirstName());
+        assertEquals("dheeraj@example.com", response.getEmail());
 
         verify(userRepository).save(any(User.class));
     }
@@ -71,7 +71,7 @@ class UserServiceImplTest {
     void shouldRejectDuplicateEmail() {
 
         UserRegisterRequestDto request = new UserRegisterRequestDto();
-        request.setFirstName("Utakarsh");
+        request.setFirstName("Dheeraj");
         request.setEmail("existing@example.com");
         request.setPassword("Password123");
 

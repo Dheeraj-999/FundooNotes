@@ -14,7 +14,7 @@ import org.springframework.stereotype.Service;
  * Description : Implements user registration business logic,
  *               including duplicate email verification and
  *               saving user details through the repository.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
