@@ -26,7 +26,7 @@ import com.fundoo.notes.dto.response.LabelResponseDto;
  * Class Name  : NoteServiceImpl
  * Description : Implements note creation, retrieval and
  *               state update operations using JWT and caching.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

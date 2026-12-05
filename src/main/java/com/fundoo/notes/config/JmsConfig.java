@@ -7,7 +7,7 @@ import org.springframework.jms.annotation.EnableJms;
 /*
  * Class Name  : JmsConfig
  * Description : Enables JMS listener support.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

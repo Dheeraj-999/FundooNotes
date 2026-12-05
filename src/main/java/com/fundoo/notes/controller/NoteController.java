@@ -17,7 +17,7 @@ import java.util.List;
  * Class Name  : NoteController
  * Description : Exposes REST endpoints for creating,
  *               retrieving and updating user notes.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

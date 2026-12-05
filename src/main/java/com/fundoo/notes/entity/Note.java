@@ -9,7 +9,7 @@ import java.util.HashSet;
  * Class Name  : Note
  * Description : Represents a note created by a user and maps
  *               note details, labels and lifecycle states to the database.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 

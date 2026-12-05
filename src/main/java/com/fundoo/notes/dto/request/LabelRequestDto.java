@@ -7,7 +7,7 @@ import jakarta.validation.constraints.Size;
 /*
  * Class Name  : LabelRequestDto
  * Description : Validates label creation and rename requests.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 25/11/2026
  */
 

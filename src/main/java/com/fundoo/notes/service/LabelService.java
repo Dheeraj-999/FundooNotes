@@ -9,7 +9,7 @@ import java.util.List;
 /*
  * Interface Name : LabelService
  * Description    : Defines operations for managing user labels.
- * Author         : Utakarsh Jain
+ * Author         : Dheeraj Buchha
  * Date           : 25/11/2026
  */
 

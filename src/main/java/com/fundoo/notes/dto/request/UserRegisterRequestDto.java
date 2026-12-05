@@ -8,7 +8,7 @@ import jakarta.validation.constraints.NotBlank;
  * Class Name  : UserRegisterRequestDto
  * Description : Stores and validates the user registration
  *               details received from the client.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
