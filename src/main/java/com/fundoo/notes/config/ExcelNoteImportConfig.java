@@ -5,7 +5,7 @@ package com.fundoo.notes.config;
  * Class Name  : ExcelNoteImportConfig
  * Description : Configures Spring Batch job for importing notes
  *               from Excel files into the database.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

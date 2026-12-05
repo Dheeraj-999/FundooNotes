@@ -11,7 +11,7 @@ import static org.junit.jupiter.api.Assertions.*;
 /*
  * Class Name  : PasswordServiceImplTest
  * Description : Tests BCrypt password encoding and verification.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 class PasswordServiceImplTest {

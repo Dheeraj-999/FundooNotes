@@ -6,7 +6,7 @@ import com.fundoo.notes.event.ReminderEvent;
 /*
  * Class Name  : ReminderEventPublisher
  * Description : Defines reminder event publishing operations.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

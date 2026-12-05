@@ -7,7 +7,7 @@ import jakarta.validation.constraints.NotBlank;
  * Class Name  : NoteRequestDto
  * Description : Accepts and validates note creation details
  *               received from the client.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
