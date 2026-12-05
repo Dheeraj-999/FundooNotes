@@ -20,7 +20,7 @@ import java.util.List;
  * Class Name  : NoteServiceImpl
  * Description : Implements note creation and retrieval
  *               operations using repositories and JWT.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

@@ -10,7 +10,7 @@ import java.util.List;
  * Class Name  : NoteService
  * Description : Defines business operations for creating
  *               and retrieving user notes.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 
