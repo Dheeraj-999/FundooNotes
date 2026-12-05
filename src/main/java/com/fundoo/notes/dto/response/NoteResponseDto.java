@@ -5,7 +5,7 @@ package com.fundoo.notes.dto.response;
  * Class Name  : NoteResponseDto
  * Description : Represents note details returned to the
  *               client after create or read operations.
- * Author      : Utkarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 

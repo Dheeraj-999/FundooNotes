@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 /*
  * Class Name  : ReminderRequestDto
  * Description : Validates reminder scheduling requests.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

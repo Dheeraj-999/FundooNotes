@@ -4,7 +4,7 @@ package com.fundoo.notes.event;
 /*
  * Class Name  : UserRegistrationEvent
  * Description : Stores user registration details for JMS messaging.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

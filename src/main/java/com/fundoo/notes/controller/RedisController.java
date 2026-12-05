@@ -13,7 +13,7 @@ import java.util.Map;
 /*
  * Class Name  : RedisController
  * Description : Exposes Redis and OTP testing endpoints.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 16/11/2026
  */
 

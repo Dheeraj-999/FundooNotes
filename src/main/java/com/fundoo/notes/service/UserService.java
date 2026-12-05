@@ -10,7 +10,7 @@ import com.fundoo.notes.dto.response.UserResponseDto;
  * Class Name  : UserService
  * Description : Defines business operations for user registration
  *               and login.
- * Author      : Utakarsh Jain
+ * Author      : Dheeraj Buchha
  * Date        : 14/11/2026
  */
 public interface UserService {
